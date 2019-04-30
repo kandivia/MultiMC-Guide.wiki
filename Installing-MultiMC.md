@@ -18,3 +18,7 @@ Upon launching MultiMC for the first time, you'll go through the Quick Setup whe
 Once done, you'll be sent to the launcher.
 
 ![](https://i.imgur.com/Jo8Lqse.png)
+
+The next step is to create your Minecraft instance and install any mods you wish.
+
+https://github.com/kandivia/MultiMC-Guide/wiki/Creating-Instances-&-Installing-Mods
