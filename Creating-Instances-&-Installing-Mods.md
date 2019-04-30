@@ -14,7 +14,7 @@ A list with all the Forge versions will populate here, select the one you want t
 
 ![](https://i.imgur.com/Bsla6nU.png)
 
-Now that Forge is installed, close the window and go back to the main launcher window. This time click "Minecraft Folder". This will bring up the instance's folder and inside there will be a "mods" folder. Drop the mods that you wish to run inside the "mods" folder.
+Now that Forge is installed, close the window and go back to the main launcher window. This time click "Minecraft Folder". This will bring up the instance's folder and inside there will be a "mods" folder. Drop the mods that you wish to run inside the "mods" folder. (If you're unsure where to find Minecraft mods, use https://minecraft.curseforge.com/mc-mods and download the mods for the version of Minecraft you will be using)
 
 ![](https://i.imgur.com/THjnxIu.png)
 
