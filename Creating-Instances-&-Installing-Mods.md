@@ -24,4 +24,4 @@ Once all your mods are dropped in the folder, go back to the main window and lau
 
 ![](https://i.imgur.com/LPqhske.png)
 
-Once that is setup, launch the instance once again and this time the game will proceed to download the necessary files and start the game! 
+Once that is set up, launch the instance once again and this time the game will proceed to download the necessary files and start the game! 
